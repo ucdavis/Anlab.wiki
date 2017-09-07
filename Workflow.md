@@ -1,3 +1,4 @@
+# Workflow
 * Client creates order (Created)
 * Client Confirms Order (Confirmed)
 * Client Prints Order to include with samples that are sent
@@ -13,6 +14,14 @@
 * Anlab pull in tests and prices (may use older price scheme) (Finalized)
 * Client Accepts Prices/Results (Accepted)
 * Client May download Results
+
+# Non-Uc Payment workflow after user clicks Accept
+* Client is directed to Payment Page with Shareable link Paid flag not set
+* Client may choose to pay with other than a credit card. If so, they are directed to an informational page where they can enter notes
+* If client choose to pay by CC, they do so and are returned to an error page or a receipt page. behind the scenes, cybersource calls our site and we change paid flag
+* When money has moved, sloth? Anlab updates or to completed 
+
+
 
 
 
