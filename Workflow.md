@@ -17,7 +17,7 @@
 
 ## Non-Uc Payment workflow after user clicks Accept
 * Client is directed to Payment Page with Shareable link Paid flag not set
-* Client may choose to pay with other than a credit card. If so, they are directed to an informational page where they can enter notes
+* Client may choose to pay with other than a credit card. If so, they are directed to an informational page. This page will have a mailto with a subject and body pre-populated.
 * If client choose to pay by CC, they do so and are returned to an error page or a receipt page. behind the scenes, cybersource calls our site and we change paid flag
 * When money has moved, sloth? Anlab updates or to completed 
 * If they choose other way, account role updates order to be paid, moves to (Complete)
