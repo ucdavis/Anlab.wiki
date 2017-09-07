@@ -20,6 +20,11 @@
 * Client may choose to pay with other than a credit card. If so, they are directed to an informational page where they can enter notes
 * If client choose to pay by CC, they do so and are returned to an error page or a receipt page. behind the scenes, cybersource calls our site and we change paid flag
 * When money has moved, sloth? Anlab updates or to completed 
+* If they choose other way, account role updates order to be paid, moves to (Complete)
+
+# UC Payment after user clicks Accept
+* Order is marked as paid
+* When money actually moves (Sloth? or account person, order is (Complete)
 
 
 
