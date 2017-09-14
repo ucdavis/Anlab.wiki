@@ -1,4 +1,19 @@
 # Workflow
+
+## Updated Workflow 2017/09/14
+* Client Creates Order, until Confirmed, can go back and edit
+* Client Confirms Order, Test item prices are locked in
+* Client Prints Confirmation page, can get to this page as long as it is in the confirmed status?
+* Lab gets samples with printout. They do their thing outside our system and enter info into labworks
+* Lab receives Order, enters workrequest number (Validates that it exists in Labworks and not in our system) Tests, quantities are updated in our system
+* Lab Finalizes Order, they may have manually sent partial results before this
+* Client now shown the download link and can pay (If they need more tests, they need to contact lab outside of our system. Lab can re-finalized and replace existing results)
+* As long as paid flag is unchecked, Client will continue to see pay buttons (Pay By CC, Pay Another Way, Pay with Account)
+
+
+
+
+
 * Client creates order (Created)
 * Client Confirms Order (Confirmed)
 * Client Prints Order to include with samples that are sent
@@ -25,6 +40,8 @@
 ## UC Payment after user clicks Accept
 * Order is marked as paid
 * When money actually moves (Sloth? or account person, order is (Complete)
+
+
 
 
 
