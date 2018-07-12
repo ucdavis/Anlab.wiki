@@ -41,6 +41,33 @@
 * Order is marked as paid
 * When money actually moves (Sloth? or account person, order is (Complete)
 
+## Paymnet Process Updated 2018/07/12
+
+### UCD Account
+* When Finalize, attempts to move money with Sloth right away. If an error, will not finalize
+* Marked as Paid.
+
+### UC Other Account
+* When Finalized:
+* User Confirms Payment
+* can change details by not account
+* after confirm payment
+* can now download
+* Email is sent to accounting
+* Marked as paid and Complete
+
+### Other - Agreement
+* When User confirms Order Email is sent to accounting
+* rest of this is the same as Other
+
+### Other
+* When Finalized
+* Confirm Payment, user must enter PO if missing
+* Send email to Accounting
+* Downloadable
+* Paid and Complete
+
+
 
 
 
