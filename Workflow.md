@@ -67,6 +67,13 @@
 * Downloadable
 * Paid and Complete
 
+### Credit Card
+* When Finalized
+* User must pay with CC
+* After Payment
+* Marked as Paid
+* Downloadable
+* After Sloth moves money, Marked as Completed
 
 
 
