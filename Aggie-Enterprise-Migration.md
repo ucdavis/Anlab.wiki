@@ -1,7 +1,7 @@
 # November/December ish
 
 * Merge Dev into Master
-* Deploy / Verify the deployment. Remember, prod deploys go into a staging sloth.
+* Deploy / Verify the deployment. Remember, prod deploys go into a staging slot.
 * Keep the use COA as false
 * Update the other config setting to use the correct AE endpoints.
 
