@@ -22,3 +22,7 @@
 
 * Confirm values in the Portal AppSettings have not been changed and these are correct.
 * ScopeEnv should be Prod
+
+# End of December? (Last year, there were 9 Sloth Txns from Dec 16 to Dec 22 (Looking at up to jan 1)
+
+* Change UseCoa to true
