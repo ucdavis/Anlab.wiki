@@ -1,4 +1,4 @@
-# December ish
+# November/December ish
 
 * Merge Dev into Master
 * Deploy / Verify the deployment. Remember, prod deploys go into a staging sloth.
@@ -6,7 +6,6 @@
 * Update the other config setting to use the correct AE endpoints.
 
 ## Config settings Defaults:
-
 
     "AggieEnterprise": {
     "GraphQlUrl": "[External]",
@@ -25,4 +24,14 @@
 
 # End of December? (Last year, there were 9 Sloth Txns from Dec 16 to Dec 22 (Looking at up to jan 1)
 
+* Process any sloth txns pending approval.
 * Change UseCoa to true
+* Change sloth to use COAs
+
+If we change the sloth settings in prod to use the COA, that means any CreditCard txns will be processed by Aggie Enterprise. But If we don't update sloth's AE settings, these will fail until we do.
+
+Once the useCoa is set to true 2 things will happen:
+1. Users will need to enter a COA for new orders using a UCD account
+2. Orders that have a KFS account will use the KFS convert when the order is finalized, then try to send that to sloth. If any of this fails, the order will not be finalized and they will get an error message.
+
+
